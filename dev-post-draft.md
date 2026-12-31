@@ -13,8 +13,8 @@ My 2026, in public: teaching, hackathons, and a studio launched on Christmas Day
 
 A single-file interactive timeline of my 2026: the teaching year, the hackathons, the builds, and the launch of Kingdom Knowledge Studio on 25 December.
 
-- Live archive: [ADD DEPLOYED LINK — Netlify drag-and-drop of index.html, or your portfolio host]
-- Code: [ADD PUBLIC GITHUB REPO LINK — push this folder to GitHub]
+- Live archive: https://cedar-creatives.github.io/my-2026-archive/
+- Code: https://github.com/Cedar-Creatives/my-2026-archive
 
 ## My 2026
 
@@ -34,10 +34,10 @@ Finish the 30-day run on 23 January 2027, move to Lagos, land a senior engineeri
 
 ---
 
-## To submit (two steps, both need Cedar)
+## To submit (one step left, needs Cedar)
 
-1. Push this folder to a public GitHub repo and paste the link above.
-2. Deploy index.html (Netlify drop, or any static host) and paste the live link above.
+1. Done: pushed to the public GitHub repo above.
+2. Done: deployed as a GitHub Pages site, live link above.
 3. Publish this post on dev.to with the #newyearchallenge tag, before 17 January 2027, 11:59 PM PST.
 
 Prizes: 10 winners, $100 each plus DEV++ membership and a badge. All valid submissions get a completion badge. Winners announced 28 January 2027.
